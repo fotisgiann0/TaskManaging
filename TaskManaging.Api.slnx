@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TaskManaging.Api/TaskManaging.Api.csproj" />
+  <Project Path="TaskManaging.Tests/TaskManaging.Tests.csproj" Id="19296672-0547-44df-bb08-95c6fd7a948d" />
+</Solution>
